@@ -1,6 +1,6 @@
 # Noor Ul Huda Qureshi
 
-### Junior Business Intelligence & Reporting Analyst
+### Power BI & Reporting Analyst
 Power BI | SQL | Excel | Data Analysis | KPI Reporting
 
 Welcome to my BI portfolio! I leverage proven experience in business intelligence, end-to-end dashboard development, and operational data analysis to transform raw data into actionable performance metrics and executive insights.
